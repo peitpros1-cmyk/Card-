@@ -1,0 +1,33 @@
+11:46:45:604 设备型号: iPhone 12 Pro Max
+11:46:45:604 设备版本号: 26.2
+11:46:45:604 平台SDK Version: 3.0.000106
+11:46:45:604 
+TRTC Version: 9.5.11234
+
+
+
+============= initSDK =============
+11:46:45:605 设备型号: iPhone 12 Pro Max
+11:46:45:605 设备版本号: 26.2
+11:46:45:605 平台SDK Version: 3.0.000106
+11:46:45:605 
+TRTC Version: 9.5.11234
+
+11:46:45:605  FHLiveManager.m 652 
+setFHLiveSDKVersion: 3.0.000106
+11:46:45:627  FHLiveManager.m 118 
+setCustomerImChannel 设置的im通道 qq SDK支持的通道 (
+    qq
+)
+11:46:45:627  FHLiveManager.m 132 
+setCustomerRtcChannel 设置的rtc通道 qq SDK支持的通道 (
+    qq
+)
+11:46:46:004  FHLiveManager.m 227 
+初始化SDK serverAddress https://ebank.canadiabank.com:8011/
+11:46:46:004  FHRTCManager.m 163 
+setRealLanguage zh-Hans
+11:46:46:005  FHLiveManager.m 201 
+设置国际化语言 首选： zh-Hans 首选模式 真正显示语言： zh-Hans 列表： (
+    "zh-Hans"
+)
